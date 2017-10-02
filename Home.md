@@ -1,5 +1,7 @@
 ### Welcome to the macOS Cookbook Wiki
 
 ## Resources
-- systemsetup
-
+- xcode
+- [systemsetup](#systemsetup)
+- pmset
+- defaults
