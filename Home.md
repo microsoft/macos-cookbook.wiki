@@ -2,6 +2,6 @@
 
 ## Resources
 - xcode
-- [systemsetup](#systemsetup)
+- [systemsetup](systemsetup)
 - pmset
 - defaults
