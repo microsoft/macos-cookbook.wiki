@@ -1,1 +1,8 @@
-Welcome to the macos-cookbook wiki!
+# Resources
+
+- [ard](ard)
+- defaults
+- pmset
+- [systemsetup](systemsetup)
+- xcode
+
