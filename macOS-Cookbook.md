@@ -1,6 +1,4 @@
-# macOS Cookbook
-
-## Resources
+# Resources
 
 - [ard](ard)
 - defaults
